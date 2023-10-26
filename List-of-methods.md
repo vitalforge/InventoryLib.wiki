@@ -1,4 +1,3 @@
-# List of methods
 ## class InventoryLib
 ```java
 static initialize(Plugin plugin) // Initialising InventoryLib from your plugin
