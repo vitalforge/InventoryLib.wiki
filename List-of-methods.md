@@ -5,7 +5,10 @@ static initialize(Plugin plugin) // Initialising InventoryLib from your plugin
 
 ## class Inventories
 ```java
-static InventoryModifier modify(Inventory inventory) // Start changing inventory
+static InventoryModifier modify(Inventory inventory)                                        // Start changing inventory
+
+static InventoryModifier modifyNew(InventoryHolder owner, int rows, String title)           // Create new chest inventory and modify it
+static InventoryModifier modifyNew(InventoryHolder owner, InventoryType type, String title) // Create new inventory and modify it
 ```
 
 ## class InventoryModifier
