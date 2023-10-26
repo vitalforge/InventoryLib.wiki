@@ -22,14 +22,3 @@ lock(ItemStack item, int... slots)        // Locking slots with replace their co
 lockHotbar(boolean lock)                  // Locking player's hotbar
 lockInventory(boolean lock)               // Locking player's inventory
 ```
-
-## RangeBuilder
-```java
-add(int index)
-addAll(int... indexes)
-addRange(int start, int end)
-remove(int index)
-removeAll(int... indexes)
-removeRange(int start, int end)
-build()
-```
